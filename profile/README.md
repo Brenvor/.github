@@ -5,7 +5,7 @@ Software para operações que precisam continuar funcionando enquanto evoluem.
 
 [Português](#sobre-a-brenvor) · [English](#english) · [Repositórios](https://github.com/orgs/Brenvor/repositories) · [NuGet](https://www.nuget.org/profiles/Brenvor)
 
-**[Guia de marca e downloads / Brand guide](https://github.com/Brenvor/.github)**
+**[Site institucional / Website](https://brenvor.github.io/.github/institucional/)** · [Guia de marca e downloads / Brand guide](https://brenvor.github.io/.github/)
 
 ## Sobre a Brenvor
 
