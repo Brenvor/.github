@@ -1,0 +1,17 @@
+:root {
+  --brenvor-color-symbol-green: #028850;
+  --brenvor-color-symbol-blue: #005DA4;
+  --brenvor-color-symbol-amber: #FAAA21;
+  --brenvor-color-symbol-light-green: #50AF52;
+  --brenvor-color-ink: #1E293A;
+  --brenvor-color-signature: #67696C;
+  --brenvor-color-primary: #005DA4;
+  --brenvor-color-deep: #122033;
+  --brenvor-color-tint: #E4F1FC;
+  --brenvor-color-accent: #FAAA21;
+  --brenvor-color-paper: #FFFFFF;
+  --brenvor-font-ui: system-ui, "Segoe UI", sans-serif;
+  --brenvor-font-code: ui-monospace, Consolas, monospace;
+  --brenvor-space: 8px;
+  --brenvor-motion: 600ms;
+}

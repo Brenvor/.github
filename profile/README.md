@@ -5,6 +5,8 @@ Software para operações que precisam continuar funcionando enquanto evoluem.
 
 [Português](#sobre-a-brenvor) · [English](#english) · [Repositórios](https://github.com/orgs/Brenvor/repositories) · [NuGet](https://www.nuget.org/profiles/Brenvor)
 
+**[Guia de marca e downloads / Brand guide](https://github.com/Brenvor/.github)**
+
 ## Sobre a Brenvor
 
 A Brenvor é uma marca de engenharia de software voltada a aplicações de negócio e sistemas que sustentam o dia a dia das empresas. Nosso ponto de partida é entender o fluxo de trabalho: o que precisa funcionar sem interrupção, onde os dados circulam e o que a equipe precisa enxergar quando algo falha.

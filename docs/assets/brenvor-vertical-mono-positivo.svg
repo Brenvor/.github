@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="515.6947 176.6851 622.5528 575.1807" role="img"><title>Brenvor | Software Engineering</title><g id="simbolo" transform="translate(690 185) scale(0.3333333333)">
+    <path fill="#1E293A" d="M 193 37 H 500 C 649 37 770 157 770 307 C 770 396 728 475 664 525 L 532 411 L 534 409 C 572 392 599 354 599 309 C 599 253 554 208 498 208 H 385 Z" />
+    <path fill="#1E293A" d="M 664 525 C 728 576 770 655 770 744 C 770 894 649 1016 500 1016 H 97 C 64 1016 37 989 37 956 V 862 L 310 619 L 418 745 L 416 747 L 312 844 H 499 C 555 844 599 799 599 744 C 599 700 572 661 534 644 L 532 642 Z" />
+    <path fill="#1E293A" d="M 37 99 C 37 65 64 37 97 37 C 112 37 124 42 137 53 L 420 307 L 311 435 L 309 433 L 208 347 V 644 L 37 795 Z" />
+    <path fill="#1E293A" d="M 418 306 L 665 525 L 416 747 L 309 620 L 411 525 L 309 433 Z" />
+  </g>
+  <g id="wordmark" transform="translate(520 570) scale(0.5)">
+    <path fill="#1E293A" d="M33 29 H95 C136 29 161 52 161 79 C161 99 151 111 137 118 C157 126 168 142 168 163 C168 195 144 216 105 216 H33 Z M68 61 V104 H100 C116 104 126 96 126 82 C126 69 116 61 101 61 Z M68 134 V184 H103 C122 184 133 174 133 159 C133 144 121 134 103 134 Z" fill-rule="evenodd" />
+    <path fill="#1E293A" d="M194 29 H256 C297 29 323 52 323 89 C323 115 308 133 284 141 L333 216 H291 L246 146 H230 V216 H194 Z M230 62 V114 H257 C276 114 288 104 288 88 C288 72 276 62 257 62 Z" fill-rule="evenodd" />
+    <path fill="#1E293A" d="M354 29 H471 V62 H389 V105 H463 V139 H389 V183 H472 V216 H354 Z" fill-rule="evenodd" />
+    <path fill="#1E293A" d="M502 29 H536 L616 154 V29 H651 V216 H615 L537 93 V216 H502 Z" fill-rule="evenodd" />
+    <path fill="#1E293A" d="M669 29 H708 L753 165 L799 29 H838 L771 216 H735 Z" fill-rule="evenodd" />
+    <path fill="#1E293A" d="M935 25 C989 25 1030 66 1030 122 C1030 178 989 219 935 219 C881 219 840 178 840 122 C840 66 881 25 935 25 Z M935 59 C901 59 877 86 877 122 C877 158 901 185 935 185 C969 185 993 158 993 122 C993 86 969 59 935 59 Z" fill-rule="evenodd" />
+    <path fill="#1E293A" d="M1056 29 H1119 C1160 29 1185 52 1185 89 C1185 115 1170 133 1146 141 L1195 216 H1153 L1108 146 H1092 V216 H1056 Z M1092 62 V114 H1119 C1138 114 1150 104 1150 88 C1150 72 1138 62 1119 62 Z" fill-rule="evenodd" />
+  </g>
+  <g id="assinatura">
+    <path fill="#1E293A" d="M 17.6 5.1 L 14.8 7 C 13.2 4.5 11.3 3.2 8.5 3.2 C 5.4 3.2 3.7 5 3.7 7.5 C 3.7 10 5.5 11.2 9.3 12.4 C 14.8 14.1 18.2 16.1 18.2 20.8 C 18.2 25.4 14.6 28.5 9.3 28.5 C 4.7 28.5 1.2 26.1 0 22.1 L 3.1 20.6 C 4.1 23.5 6.4 25.2 9.3 25.2 C 12.8 25.2 14.8 23.5 14.8 20.9 C 14.8 18.2 12.5 17 8.2 15.6 C 3.4 14.1 0.3 12.1 0.3 7.6 C 0.3 3.1 3.7 0 8.6 0 C 12.6 0 15.8 1.9 17.6 5.1 Z" fill-rule="evenodd" transform="translate(575.7 703.1) scale(1.027473 1.000000)" />
+    <path fill="#1E293A" d="M 13.5 0 C 21.1 0 27 6.1 27 14.25 C 27 22.4 21.1 28.5 13.5 28.5 C 5.9 28.5 0 22.4 0 14.25 C 0 6.1 5.9 0 13.5 0 Z M 13.5 3.4 C 7.8 3.4 3.6 8 3.6 14.25 C 3.6 20.5 7.8 25.1 13.5 25.1 C 19.2 25.1 23.4 20.5 23.4 14.25 C 23.4 8 19.2 3.4 13.5 3.4 Z" fill-rule="evenodd" transform="translate(599.7 703.1) scale(1.003704 1.000000)" />
+    <path fill="#1E293A" d="M0 0 H16.2 V3.2 H3.5 V12 H14.9 V15.2 H3.5 V27.5 H0 Z" fill-rule="evenodd" transform="translate(633.6 703.7) scale(1.018519 1.000000)" />
+    <path fill="#1E293A" d="M0 0 H19.2 V3.3 H11.35 V27.5 H7.85 V3.3 H0 Z" fill-rule="evenodd" transform="translate(654.7 703.7) scale(1.000000 1.000000)" />
+    <path fill="#1E293A" d="M0 0 H3.8 L9.8 22.2 L15.7 0 H18.7 L24.8 22.2 L30.5 0 H34.3 L26.6 27.5 H23.1 L17.2 6.5 L11.6 27.5 H8 Z" fill-rule="evenodd" transform="translate(677.7 703.7) scale(0.997085 1.000000)" />
+    <path fill="#1E293A" d="M10 0 H14.1 L24.1 27.5 H20.3 L17.5 19.8 H6.6 L3.8 27.5 H0 Z M7.8 16.6 H16.3 L12.05 4.6 Z" fill-rule="evenodd" transform="translate(714.8 703.7) scale(1.008299 1.000000)" />
+    <path fill="#1E293A" d="M0 0 H8.7 C14.6 0 17.8 3.2 17.8 8.1 C17.8 12.3 15.3 15.2 11.4 16 L19 27.5 H14.8 L7.6 16.4 H3.5 V27.5 H0 Z M3.5 3.2 V13.2 H8.6 C12.2 13.2 14.3 11.4 14.3 8.2 C14.3 5 12.2 3.2 8.6 3.2 Z" fill-rule="evenodd" transform="translate(744.7 703.7) scale(1.005263 1.000000)" />
+    <path fill="#1E293A" d="M0 0 H16.5 V3.2 H3.5 V11.9 H15.4 V15.1 H3.5 V24.3 H16.5 V27.5 H0 Z" fill-rule="evenodd" transform="translate(769.8 703.7) scale(1.030303 1.000000)" />
+    <path fill="#1E293A" d="M0 0 H16.5 V3.2 H3.5 V11.9 H15.4 V15.1 H3.5 V24.3 H16.5 V27.5 H0 Z" fill-rule="evenodd" transform="translate(805.7 703.7) scale(1.000000 1.000000)" />
+    <path fill="#1E293A" d="M0 0 H3.7 L18.1 21.6 V0 H21.6 V27.5 H18 L3.5 5.9 V27.5 H0 Z" fill-rule="evenodd" transform="translate(828.9 703.7) scale(1.018519 1.000000)" />
+    <path fill="#1E293A" d="M 23.6 4.5 L 21.1 7 C 19.1 4.6 16.5 3.4 13.5 3.4 C 7.9 3.4 3.6 8 3.6 14.25 C 3.6 20.5 7.9 25.1 13.7 25.1 C 19.1 25.1 23.1 21.8 23.4 16.6 H13.7 V13.3 H27 V15.1 C27 23.2 21.6 28.5 13.7 28.5 C5.9 28.5 0 22.4 0 14.25 C0 6.1 5.9 0 13.5 0 C17.6 0 21.1 1.6 23.6 4.5 Z" fill-rule="evenodd" transform="translate(857 703.1) scale(1.000000 1.000000)" />
+    <path fill="#1E293A" d="M0 0 H3.5 V27.5 H0 Z" fill-rule="evenodd" transform="translate(891 703.7) scale(1.028571 1.000000)" />
+    <path fill="#1E293A" d="M0 0 H3.7 L18.1 21.6 V0 H21.6 V27.5 H18 L3.5 5.9 V27.5 H0 Z" fill-rule="evenodd" transform="translate(902.7 703.7) scale(1.009259 1.000000)" />
+    <path fill="#1E293A" d="M0 0 H16.5 V3.2 H3.5 V11.9 H15.4 V15.1 H3.5 V24.3 H16.5 V27.5 H0 Z" fill-rule="evenodd" transform="translate(932.7 703.7) scale(1.000000 1.000000)" />
+    <path fill="#1E293A" d="M0 0 H16.5 V3.2 H3.5 V11.9 H15.4 V15.1 H3.5 V24.3 H16.5 V27.5 H0 Z" fill-rule="evenodd" transform="translate(956.7 703.7) scale(1.000000 1.000000)" />
+    <path fill="#1E293A" d="M0 0 H8.7 C14.6 0 17.8 3.2 17.8 8.1 C17.8 12.3 15.3 15.2 11.4 16 L19 27.5 H14.8 L7.6 16.4 H3.5 V27.5 H0 Z M3.5 3.2 V13.2 H8.6 C12.2 13.2 14.3 11.4 14.3 8.2 C14.3 5 12.2 3.2 8.6 3.2 Z" fill-rule="evenodd" transform="translate(980 703.7) scale(1.005263 1.000000)" />
+    <path fill="#1E293A" d="M0 0 H3.5 V27.5 H0 Z" fill-rule="evenodd" transform="translate(1005.7 703.7) scale(1.057143 1.000000)" />
+    <path fill="#1E293A" d="M0 0 H3.7 L18.1 21.6 V0 H21.6 V27.5 H18 L3.5 5.9 V27.5 H0 Z" fill-rule="evenodd" transform="translate(1017.8 703.7) scale(1.009259 1.000000)" />
+    <path fill="#1E293A" d="M 23.6 4.5 L 21.1 7 C 19.1 4.6 16.5 3.4 13.5 3.4 C 7.9 3.4 3.6 8 3.6 14.25 C 3.6 20.5 7.9 25.1 13.7 25.1 C 19.1 25.1 23.1 21.8 23.4 16.6 H13.7 V13.3 H27 V15.1 C27 23.2 21.6 28.5 13.7 28.5 C5.9 28.5 0 22.4 0 14.25 C0 6.1 5.9 0 13.5 0 C17.6 0 21.1 1.6 23.6 4.5 Z" fill-rule="evenodd" transform="translate(1046 703.1) scale(1.003704 1.000000)" />
+  </g>
+</svg>
